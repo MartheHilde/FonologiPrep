@@ -412,3 +412,23 @@ h3{margin:0 0 6px}
  .phoneme-table th,.phoneme-table td{padding:7px 5px}
 }
 @media(prefers-reduced-motion:reduce){button{transition:none}button:hover{transform:none}}
+
+/* Morphology tree builder */
+.morph-exercise{overflow:hidden}
+.morph-guide{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel-soft);line-height:1.5;margin:10px 0 4px}.morph-guide span{display:block;color:var(--muted);margin-top:4px}
+.morph-tree{overflow-x:auto;padding:24px 8px 12px;min-height:180px}
+.morph-node-wrap{display:flex;flex-direction:column;align-items:center;min-width:max-content}
+.morph-node-card{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel-soft);box-shadow:var(--shadow);min-width:150px}
+.morph-node-label{width:140px;text-align:center;font-weight:700;font-size:1rem;padding:9px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}
+.morph-node-type{width:100%;max-width:200px;padding:8px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}
+.morph-node-buttons{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;max-width:260px}
+.morph-small{padding:6px 9px;font-size:.8rem}
+.morph-branches{display:flex;gap:20px;justify-content:center;position:relative;padding-top:25px;margin-top:2px}
+.morph-branches:after{content:"";position:absolute;top:0;left:25%;right:25%;border-top:2px solid var(--line)}
+.morph-branches:before{content:'';position:absolute;top:0;left:50%;height:12px;border-left:2px solid var(--line)}
+.morph-branches>.morph-node-wrap{position:relative}
+.morph-branches>.morph-node-wrap:before{content:'';position:absolute;top:-25px;height:25px;border-left:2px solid var(--line)}
+.morph-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.morph-solution{margin-top:10px;padding:10px;background:rgba(255,255,255,.5);border-radius:8px}
+.morph-solution pre{white-space:pre-wrap;font-family:inherit;font-size:.9rem;margin:8px 0}
+@media(max-width:600px){.morph-guide{font-size:.92rem}.morph-branches{gap:10px}.morph-node-card{min-width:125px;padding:8px}.morph-node-label{width:115px}.morph-node-type{max-width:160px;font-size:.85rem}.morph-actions>*{flex:1 1 100%}}

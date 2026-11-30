@@ -1,5 +1,5 @@
-const CACHE_NAME = 'lydskrift-trener-v1';
-const APP_FILES = ['./', './index.html', './styles.css', './app.js', './data/oppgaver.json', './data/phonemer.json', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE_NAME = 'lydskrift-trener-v2';
+const APP_FILES = ['./', './index.html', './styles.css', './app.js', './data/oppgaver.json', './data/phonemer.json', './data/morfologi.json', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
 });

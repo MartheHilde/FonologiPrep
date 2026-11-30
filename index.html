@@ -10,6 +10,7 @@
     <button class="nav-button active" data-module="trainer">Lydskrifttrener</button>
     <button class="nav-button" data-module="reference">Fonemoversikt</button>
     <button class="nav-button" data-module="quiz">Fonemtrening</button>
+    <button class="nav-button" data-module="morphology">Morfologi</button>
   </nav>
   <section id="module-trainer" class="module-view">
   
@@ -46,6 +47,20 @@
   <section id="module-quiz" class="module-view hidden">
     <section class="panel quiz-panel"><div class="exercise-meta"><span id="quizProgress">Fonemtrening</span><span>Velg riktig beskrivelse</span></div><div class="quiz-symbol" id="quizSymbol">/p/</div><p id="quizQuestion" class="quiz-question">Hva er artikulasjonsmåten?</p><div id="quizOptions" class="quiz-options"></div><div id="quizFeedback" class="feedback hidden" aria-live="polite"></div><div class="actions"><button id="quizCheck" class="primary large">Sjekk svar</button><button id="quizNext" class="secondary">Neste fonem →</button></div></section>
   </section>
+
+  <section id="module-morphology" class="module-view hidden">
+    <section class="panel morph-controls">
+      <div class="control-group"><label for="morphSet">Morfologioppgaver</label><select id="morphSet"></select></div>
+      <div class="morph-guide"><strong>Kom i gang:</strong> Start med ordformen. Legg til så mange grener som analysen krever, velg morfemtype, og trekk stammer videre ned til rot. En rot skal også ha et stamme-nivå over seg. <span>Tips: Det er ofte nyttig å skille ut bøyningsmorfem først.</span></div>
+    </section>
+    <section class="panel morph-exercise">
+      <div class="exercise-meta"><span id="morphProgress">Oppgave</span><span id="morphCategory">Kategori</span></div>
+      <div class="word-card"><div class="small-label">Analyser dette ordet</div><div id="morphWord" class="word">—</div></div>
+      <div id="morphTree" class="morph-tree"></div>
+      <div class="morph-actions"><button id="morphCheck" class="primary large">Sjekk tre</button><button id="morphReset" class="secondary">Start treet på nytt</button><button id="morphNext" class="secondary">Neste oppgave →</button></div>
+      <div id="morphFeedback" class="feedback hidden" aria-live="polite"></div>
+    </section>
+  </section>
   <section class="panel stats"><div><strong id="correctCount">0</strong><span>riktige</span></div><div><strong id="attemptCount">0</strong><span>forsøk</span></div><div><strong id="accuracy">0 %</strong><span>treffsikkerhet</span></div></section>
-  <footer><span>Oppgaver og fasit ligger i <code>data/oppgaver.json</code>.</span><span>Progresjon lagres lokalt i nettleseren.</span></footer>
+  <footer><span>Oppgaver og fasit ligger i <code>data/oppgaver.json</code> og morfologioppgavene i <code>data/morfologi.json</code>.</span><span>Progresjon lagres lokalt i nettleseren.</span></footer>
 </main><script src="app.js"></script></body></html>

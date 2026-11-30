@@ -1,0 +1,801 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "id": "hefte-eksempler",
+      "title": "Morfologiske trær – startsett",
+      "exercises": [
+        {
+          "id": "bilturen",
+          "word": "bilturen",
+          "categories": [
+            "sammensetning",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "bilturen",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "bilturen",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "biltur",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "bil",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "bil",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "tur",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "tur",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "en",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Skill ut bøyningsmorfemet -en først. Del deretter stammen biltur i bil og tur. Begge delene skal være stamme, og trekkes videre ned til rot."
+        },
+        {
+          "id": "malingen",
+          "word": "malingen",
+          "categories": [
+            "avledning",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "malingen",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "malingen",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "maling",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "mal",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "mal",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "ing",
+                    "type": "avledningsmorfem",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "label": "en",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Skill ut bøyningsmorfemet -en. Del maling i mal (stamme) og -ing (avledningsmorfem). Trekk mal-stammen videre ned til rot."
+        },
+        {
+          "id": "brannbil",
+          "word": "brannbil",
+          "categories": [
+            "sammensetning"
+          ],
+          "blankTree": {
+            "label": "brannbil",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "brannbil",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "brann",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "brann",
+                    "type": "rot",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "label": "bil",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "bil",
+                    "type": "rot",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          "hint": "Del ordformen i brann og bil. Begge delene skal først klassifiseres som stamme og trekkes videre ned til rot."
+        },
+        {
+          "id": "baerturen",
+          "word": "bærturen",
+          "categories": [
+            "sammensetning",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "bærturen",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "bærturen",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "bærtur",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "bær",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "bær",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "tur",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "tur",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "-en",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser bærturen ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "blaabaerturen",
+          "word": "blåbærturen",
+          "categories": [
+            "sammensetning",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "blåbærturen",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "blåbærturen",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "blåbærtur",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "blåbær",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "blå",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "blå",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "bær",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "bær",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "tur",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "tur",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "-en",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser blåbærturen ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "blaamaling",
+          "word": "blåmalingen",
+          "categories": [
+            "sammensetning",
+            "avledning",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "blåmalingen",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "blåmalingen",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "blåmaling",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "blå",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "blå",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "maling",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "mal",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "mal",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "-ing",
+                        "type": "avledningsmorfem",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "-en",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser blåmalingen ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "raakjoere",
+          "word": "råkjøre",
+          "categories": [
+            "sammensetning"
+          ],
+          "blankTree": {
+            "label": "råkjøre",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "råkjøre",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "rå",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "rå",
+                    "type": "rot",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "label": "kjøre",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "kjøre",
+                    "type": "rot",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          "hint": "Analyser råkjøre ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "vennligheten",
+          "word": "vennligheten",
+          "categories": [
+            "avledning",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "vennligheten",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "vennligheten",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "vennlighet",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "vennlig",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "venn",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "venn",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "-lig",
+                        "type": "avledningsmorfem",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "-het",
+                    "type": "avledningsmorfem",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "label": "-en",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser vennligheten ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "paagaende",
+          "word": "pågående",
+          "categories": [
+            "avledning"
+          ],
+          "blankTree": {
+            "label": "pågående",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "pågående",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "pågå",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "på",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "på",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "gå",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "gå",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "-ende",
+                "type": "avledningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser pågående ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "svinelaershansker",
+          "word": "svinelærshansker",
+          "categories": [
+            "sammensetning",
+            "fugemorfem",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "svinelærshansker",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "svinelærshansker",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "svinelærshanske",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "svinelær",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "svin",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "svin",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "lær",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "lær",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "-s-",
+                        "type": "fugemorfem",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "hanske",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "hanske",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "-er",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser svinelærshansker ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "dameskinnhansker",
+          "word": "dameskinnhansker",
+          "categories": [
+            "sammensetning",
+            "fugemorfem",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "dameskinnhansker",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "dameskinnhansker",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "dameskinnhanske",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "dameskinn",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "dame",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "dame",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "skinn",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "skinn",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "-s-",
+                        "type": "fugemorfem",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "hanske",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "hanske",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "-er",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser dameskinnhansker ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "avlingsoekningen",
+          "word": "avlingsøkningen",
+          "categories": [
+            "sammensetning",
+            "avledning",
+            "fugemorfem",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "avlingsøkningen",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "avlingsøkningen",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "avlingsøkning",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "avling",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "avle",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "avle",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "-ing",
+                        "type": "avledningsmorfem",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "økning",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "øke",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "øke",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "-ning",
+                        "type": "avledningsmorfem",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "-s-",
+                    "type": "fugemorfem",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "label": "-en",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser avlingsøkningen ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        },
+        {
+          "id": "eksamensoppgavene",
+          "word": "eksamensoppgavene",
+          "categories": [
+            "sammensetning",
+            "fugemorfem",
+            "bøyning"
+          ],
+          "blankTree": {
+            "label": "eksamensoppgavene",
+            "type": "ordform",
+            "children": []
+          },
+          "answerTree": {
+            "label": "eksamensoppgavene",
+            "type": "ordform",
+            "children": [
+              {
+                "label": "eksamensoppgave",
+                "type": "stamme",
+                "children": [
+                  {
+                    "label": "eksamen",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "eksamen",
+                        "type": "rot",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "label": "-s-",
+                    "type": "fugemorfem",
+                    "children": []
+                  },
+                  {
+                    "label": "oppgave",
+                    "type": "stamme",
+                    "children": [
+                      {
+                        "label": "opp",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "opp",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "label": "gave",
+                        "type": "stamme",
+                        "children": [
+                          {
+                            "label": "gave",
+                            "type": "rot",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "label": "-ne",
+                "type": "bøyningsmorfem",
+                "children": []
+              }
+            ]
+          },
+          "hint": "Analyser eksamensoppgavene ved å skille ut morfemene. Trekk stammer videre ned til rot der det er relevant."
+        }
+      ]
+    }
+  ]
+}
